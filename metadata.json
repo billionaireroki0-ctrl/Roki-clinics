@@ -1,0 +1,6 @@
+{
+  "name": "ROKI Clinics Nairobi",
+  "description": "Trusted outpatient medical clinic at Landmark Plaza, Argwings Kodhek Rd, Nairobi — general consultations, specialist care, lab tests, ultrasound, and antenatal care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
