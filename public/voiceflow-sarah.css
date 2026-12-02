@@ -1,0 +1,6 @@
+/* Hide the default Voiceflow launcher bubble and proactive prompt so the custom "Talk to Sarah" button controls opening the chat. */
+.vfrc-launcher,
+.vfrc-proactive,
+[class*="vfrc-launcher"] {
+  display: none !important;
+}

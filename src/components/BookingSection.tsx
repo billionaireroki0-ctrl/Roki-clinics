@@ -105,38 +105,38 @@ export function BookingSection({
   };
 
   return (
-    <section id="book" className="bg-[#F5F7F7] border-y border-[#DCE6E6] py-12 md:py-16">
+    <section id="book" className="bg-[#F4EFE8] border-y border-[#E4DDD3] py-12 md:py-16">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-white rounded-2xl border border-[#DCE6E6] p-6 sm:p-8 lg:p-10">
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-6 border-b border-[#E9EFEF]">
+        <div className="bg-white rounded-2xl border border-[#E4DDD3] p-6 sm:p-8 lg:p-10">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-6 border-b border-[#EDE7DF]">
             <div>
-              <p className="text-xs font-medium tracking-wide text-[#0A7C7B]">
+              <p className="text-xs font-semibold tracking-wide text-[#1B5E4A]">
                 Quick Appointment Request
               </p>
-              <h2 className="mt-1.5 font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#1A2A2A]">
+              <h2 className="mt-1.5 font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#241E1A]">
                 Request a visit in under 2 minutes
               </h2>
             </div>
-            <p className="text-sm text-[#4B5E5E] max-w-md">
+            <p className="text-sm text-[#5C534B] max-w-md">
               Walk-ins are welcome, or share your preferred slot below and our reception desk will call you to arrange your visit.
             </p>
           </div>
 
           {submitted ? (
             <div
-              className="mt-6 rounded-xl bg-[#E6F4F3] border border-[#BEE0DE] p-6 sm:p-8"
+              className="mt-6 rounded-xl bg-[#E8EFEA] border border-[#C6DACD] p-6 sm:p-8"
               role="status"
               aria-live="polite"
             >
               <div className="flex items-start gap-4">
-                <CheckCircle2 className="w-6 h-6 text-[#0A7C7B] shrink-0 mt-0.5" aria-hidden="true" />
+                <CheckCircle2 className="w-6 h-6 text-[#1B5E4A] shrink-0 mt-0.5" aria-hidden="true" />
                 <div className="space-y-3 flex-1">
-                  <h3 className="font-display text-xl font-semibold text-[#1A2A2A]">
+                  <h3 className="font-display text-xl font-semibold text-[#241E1A]">
                     Thank you {submitted.name}! Our team will call you on {submitted.phone} to confirm.
                   </h3>
-                  <p className="text-sm text-[#4B5E5E]">
-                    Request received for <span className="font-medium text-[#1A2A2A]">{submitted.serviceName}</span> on{' '}
-                    <span className="font-medium text-[#1A2A2A] tabular-nums">{submitted.preferredDate}</span> ({submitted.preferredTime}
+                  <p className="text-sm text-[#5C534B]">
+                    Request received for <span className="font-medium text-[#241E1A]">{submitted.serviceName}</span> on{' '}
+                    <span className="font-medium text-[#241E1A] tabular-nums">{submitted.preferredDate}</span> ({submitted.preferredTime}
                     {submitted.doctorName ? ` · Preference: ${submitted.doctorName}` : ''}). Your appointment is pending confirmation by our team.
                   </p>
                   <div className="pt-2 flex flex-wrap items-center gap-3">
@@ -144,7 +144,7 @@ export function BookingSection({
                       href={buildWhatsappHref(submitted)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#0A7C7B] text-white text-sm font-medium hover:bg-[#086362] transition-colors whitespace-nowrap shrink-0"
+                      className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#1B5E4A] text-white text-sm font-medium hover:bg-[#144738] transition-colors whitespace-nowrap shrink-0"
                     >
                       <MessageCircle className="w-4 h-4" aria-hidden="true" />
                       Send Details via WhatsApp
@@ -152,7 +152,7 @@ export function BookingSection({
                     <button
                       type="button"
                       onClick={resetForm}
-                      className="inline-flex items-center px-4 py-2.5 rounded-lg border border-[#BDD6D5] bg-white text-[#1A2A2A] text-sm font-medium hover:bg-[#F5F7F7] transition-colors whitespace-nowrap shrink-0"
+                      className="inline-flex items-center px-4 py-2.5 rounded-lg border border-[#D4C9BC] bg-white text-[#241E1A] text-sm font-medium hover:bg-[#FAF6F0] transition-colors whitespace-nowrap shrink-0"
                     >
                       Submit Another Request
                     </button>
@@ -164,7 +164,7 @@ export function BookingSection({
             <form onSubmit={handleSubmit} className="mt-6 space-y-5" noValidate>
               {errorMessage && (
                 <div
-                  className="rounded-lg bg-red-50 border border-red-200 px-4 py-3 text-sm text-red-900"
+                  className="rounded-lg bg-[#FDF2F0] border border-[#ECC8C1] px-4 py-3 text-sm text-[#7C2D1F]"
                   role="alert"
                 >
                   {errorMessage}
@@ -173,7 +173,7 @@ export function BookingSection({
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
                 <div>
-                  <label htmlFor="booking-name" className="block text-sm font-medium text-[#1A2A2A] mb-1.5">
+                  <label htmlFor="booking-name" className="block text-sm font-medium text-[#241E1A] mb-1.5">
                     Full Name
                   </label>
                   <input
@@ -183,12 +183,12 @@ export function BookingSection({
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="e.g. Wanjiku Kamau"
-                    className="w-full h-11 px-3.5 rounded-lg border border-[#CAD7D7] bg-white text-sm text-[#1A2A2A] placeholder:text-[#7E9191] focus:outline-none focus:ring-2 focus:ring-[#0A7C7B] focus:border-[#0A7C7B]"
+                    className="w-full h-11 px-3.5 rounded-lg border border-[#D4C9BC] bg-[#FCF9F5] text-sm text-[#241E1A] placeholder:text-[#968A7E] focus:outline-none focus:ring-2 focus:ring-[#1B5E4A] focus:border-[#1B5E4A]"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="booking-phone" className="block text-sm font-medium text-[#1A2A2A] mb-1.5">
+                  <label htmlFor="booking-phone" className="block text-sm font-medium text-[#241E1A] mb-1.5">
                     Phone Number
                   </label>
                   <input
@@ -198,19 +198,19 @@ export function BookingSection({
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="e.g. 0712 345 678"
-                    className="w-full h-11 px-3.5 rounded-lg border border-[#CAD7D7] bg-white text-sm text-[#1A2A2A] placeholder:text-[#7E9191] tabular-nums focus:outline-none focus:ring-2 focus:ring-[#0A7C7B] focus:border-[#0A7C7B]"
+                    className="w-full h-11 px-3.5 rounded-lg border border-[#D4C9BC] bg-[#FCF9F5] text-sm text-[#241E1A] placeholder:text-[#968A7E] tabular-nums focus:outline-none focus:ring-2 focus:ring-[#1B5E4A] focus:border-[#1B5E4A]"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="booking-service" className="block text-sm font-medium text-[#1A2A2A] mb-1.5">
+                  <label htmlFor="booking-service" className="block text-sm font-medium text-[#241E1A] mb-1.5">
                     Service
                   </label>
                   <select
                     id="booking-service"
                     value={selectedServiceId}
                     onChange={(e) => onServiceChange(e.target.value)}
-                    className="w-full h-11 px-3 rounded-lg border border-[#CAD7D7] bg-white text-sm text-[#1A2A2A] focus:outline-none focus:ring-2 focus:ring-[#0A7C7B] focus:border-[#0A7C7B]"
+                    className="w-full h-11 px-3 rounded-lg border border-[#D4C9BC] bg-[#FCF9F5] text-sm text-[#241E1A] focus:outline-none focus:ring-2 focus:ring-[#1B5E4A] focus:border-[#1B5E4A]"
                   >
                     {CLINIC_SERVICES.map((service) => (
                       <option key={service.id} value={service.id}>
@@ -221,7 +221,7 @@ export function BookingSection({
                 </div>
 
                 <div>
-                  <label htmlFor="booking-date" className="block text-sm font-medium text-[#1A2A2A] mb-1.5">
+                  <label htmlFor="booking-date" className="block text-sm font-medium text-[#241E1A] mb-1.5">
                     Preferred Date
                   </label>
                   <input
@@ -231,22 +231,22 @@ export function BookingSection({
                     required
                     value={preferredDate}
                     onChange={(e) => setPreferredDate(e.target.value)}
-                    className="w-full h-11 px-3.5 rounded-lg border border-[#CAD7D7] bg-white text-sm text-[#1A2A2A] tabular-nums focus:outline-none focus:ring-2 focus:ring-[#0A7C7B] focus:border-[#0A7C7B]"
+                    className="w-full h-11 px-3.5 rounded-lg border border-[#D4C9BC] bg-[#FCF9F5] text-sm text-[#241E1A] tabular-nums focus:outline-none focus:ring-2 focus:ring-[#1B5E4A] focus:border-[#1B5E4A]"
                   />
                 </div>
 
                 <div>
-                  <span className="block text-sm font-medium text-[#1A2A2A] mb-1.5">
+                  <span className="block text-sm font-medium text-[#241E1A] mb-1.5">
                     Preferred Time
                   </span>
-                  <div className="grid grid-cols-2 gap-1.5 p-1 rounded-lg bg-[#F5F7F7] border border-[#DCE6E6] h-11">
+                  <div className="grid grid-cols-2 gap-1.5 p-1 rounded-lg bg-[#F4EFE8] border border-[#E4DDD3] h-11">
                     <button
                       type="button"
                       onClick={() => setPreferredTime('Morning')}
-                      className={`rounded-md text-xs font-medium transition-colors whitespace-nowrap ${
+                      className={`rounded-md text-xs font-medium transition-colors whitespace-nowrap cursor-pointer ${
                         preferredTime === 'Morning'
-                          ? 'bg-white text-[#0A7C7B] shadow-xs border border-[#DCE6E6]'
-                          : 'text-[#4B5E5E] hover:text-[#1A2A2A]'
+                          ? 'bg-white text-[#1B5E4A] shadow-xs border border-[#E4DDD3]'
+                          : 'text-[#5C534B] hover:text-[#241E1A]'
                       }`}
                     >
                       Morning
@@ -254,10 +254,10 @@ export function BookingSection({
                     <button
                       type="button"
                       onClick={() => setPreferredTime('Afternoon')}
-                      className={`rounded-md text-xs font-medium transition-colors whitespace-nowrap ${
+                      className={`rounded-md text-xs font-medium transition-colors whitespace-nowrap cursor-pointer ${
                         preferredTime === 'Afternoon'
-                          ? 'bg-white text-[#0A7C7B] shadow-xs border border-[#DCE6E6]'
-                          : 'text-[#4B5E5E] hover:text-[#1A2A2A]'
+                          ? 'bg-white text-[#1B5E4A] shadow-xs border border-[#E4DDD3]'
+                          : 'text-[#5C534B] hover:text-[#241E1A]'
                       }`}
                     >
                       Afternoon
@@ -268,14 +268,14 @@ export function BookingSection({
 
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pt-2">
                 <div className="flex flex-col sm:flex-row sm:items-center gap-3">
-                  <label htmlFor="booking-doctor" className="text-xs font-medium text-[#4B5E5E] whitespace-nowrap">
+                  <label htmlFor="booking-doctor" className="text-xs font-medium text-[#5C534B] whitespace-nowrap">
                     Optional doctor preference:
                   </label>
                   <select
                     id="booking-doctor"
                     value={selectedDoctorId}
                     onChange={(e) => onDoctorChange(e.target.value)}
-                    className="h-9 px-3 rounded-lg border border-[#DCE6E6] bg-[#F5F7F7] text-xs text-[#1A2A2A] focus:outline-none focus:ring-2 focus:ring-[#0A7C7B]"
+                    className="h-9 px-3 rounded-lg border border-[#E4DDD3] bg-[#FCF9F5] text-xs text-[#241E1A] focus:outline-none focus:ring-2 focus:ring-[#1B5E4A]"
                   >
                     <option value="">First available clinician</option>
                     {CLINIC_DOCTORS.map((doc) => (
@@ -289,14 +289,14 @@ export function BookingSection({
                 <div className="flex flex-wrap items-center gap-3">
                   <a
                     href={CLINIC_INFO.phoneHref}
-                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-[#CAD7D7] text-sm font-medium text-[#1A2A2A] hover:bg-[#F5F7F7] transition-colors whitespace-nowrap shrink-0"
+                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-[#D4C9BC] text-sm font-medium text-[#241E1A] hover:bg-[#FAF6F0] transition-colors whitespace-nowrap shrink-0"
                   >
-                    <PhoneCall className="w-4 h-4 text-[#0A7C7B]" aria-hidden="true" />
+                    <PhoneCall className="w-4 h-4 text-[#1B5E4A]" aria-hidden="true" />
                     Call Reception
                   </a>
                   <button
                     type="submit"
-                    className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg bg-[#0A7C7B] text-white text-sm font-semibold hover:bg-[#086362] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg bg-[#1B5E4A] text-white text-sm font-semibold hover:bg-[#144738] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                   >
                     <CalendarCheck className="w-4 h-4" aria-hidden="true" />
                     Request Appointment
@@ -304,7 +304,7 @@ export function BookingSection({
                 </div>
               </div>
 
-              <p className="text-xs text-[#4B5E5E] pt-1">
+              <p className="text-xs text-[#5C534B] pt-1">
                 Our team will call you to confirm. We do not confirm bookings automatically.
               </p>
             </form>

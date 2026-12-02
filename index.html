@@ -18,25 +18,36 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
       rel="stylesheet"
     />
   </head>
-  <body class="bg-white text-[#1A2A2A] antialiased selection:bg-[#E6F4F3] selection:text-[#0A7C7B]">
+  <body class="bg-[#FCF9F5] text-[#241E1A] antialiased selection:bg-[#E8EFEA] selection:text-[#1B5E4A]">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
     <script type="text/javascript">
       (function(d, t) {
           var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
           v.onload = function() {
-            window.voiceflow.chat.load({
+            Promise.resolve(window.voiceflow.chat.load({
               verify: { projectID: '6b04084c4c374c8cd3281e2b' },
               url: 'https://general-runtime.voiceflow.com',
               voice: {
                 url: 'https://runtime-api.voiceflow.com'
+              },
+              assistant: {
+                title: 'Sarah',
+                description: 'ROKI Clinics Reception · Ask about hours, services & visits',
+                color: '#1B5E4A',
+                stylesheet: window.location.origin + '/voiceflow-sarah.css'
+              }
+            })).then(function() {
+              if (window.__pendingOpenSarahChat && window.voiceflow && window.voiceflow.chat) {
+                window.__pendingOpenSarahChat = false;
+                window.voiceflow.chat.open();
               }
             });
-          }
+          };
           v.src = 'https://cdn.voiceflow.com/widget-next/bundle.mjs'; v.type = 'text/javascript'; s.parentNode.insertBefore(v, s);
       })(document, 'script');
     </script>

@@ -1,20 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
   --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
-  --color-clinic-teal: #0A7C7B;
-  --color-clinic-teal-dark: #086362;
-  --color-clinic-mint: #E6F4F3;
-  --color-clinic-surface: #F5F7F7;
-  --color-clinic-ink: #1A2A2A;
-  --color-clinic-muted: #4B5E5E;
+  --color-clinic-primary: #1B5E4A;
+  --color-clinic-primary-dark: #144738;
+  --color-clinic-sage: #E8EFEA;
+  --color-clinic-linen: #FCF9F5;
+  --color-clinic-stone: #F4EFE8;
+  --color-clinic-ink: #241E1A;
+  --color-clinic-muted: #5C534B;
+  --color-clinic-amber: #B87D32;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    color: #1A2A2A;
+    color: #241E1A;
+    background-color: #FCF9F5;
     scroll-behavior: smooth;
   }
 
